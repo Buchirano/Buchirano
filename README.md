@@ -18,7 +18,7 @@ Python, Java, TypeScript · Playwright, Selenium, pytest, REST Assured · Docker
 
 ## Background
 
-- Test Automation Engineer, 5 years, currently at VetsEZ (Health Data Management Program)
+- Test Automation Engineer, 5 years, across healthcare data and enterprise applications
 - Independent AI evaluation work: benchmark creation and auditing, model and agent evaluation, code review
 - B.S. Computer Science, Western Governors University, 2025
 - Founder, Boltz Automation LLC, a Pennsylvania company providing AI annotation, benchmark development, and evaluation services to AI labs and data vendors
