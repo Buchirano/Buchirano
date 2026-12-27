@@ -18,6 +18,15 @@ I build the tests that decide whether AI systems and software actually work: cod
 - A pytest API suite covering auth, authorization boundaries, and response contracts
 - Self-booting test environment, parallel execution, and full CI
 
+## Selected work
+
+Scale from professional AI evaluation engagements, methods demonstrated in the repo above. Full detail: [Selected Work](https://github.com/Buchirano/ai-evaluation-engineering/blob/main/docs/selected-work.md)
+
+- 12 containerized benchmark tasks across 11 open-source Python libraries, graded over 16 isolated model runs
+- Caught a partial fix that passed all 2,298 existing tests in its library and still missed the failure path
+- 1,388,674 position checks and 196,080 rule checks built as independent ground truth
+- More than 325,000 data rows recomputed independently and reconciled
+
 ## What I work with
 
 Python, Java, TypeScript · Playwright, Selenium, pytest, REST Assured · Docker, Jenkins, GitHub Actions · API and contract testing, HL7 FHIR validation · Benchmark design, rubric scoring, LLM-as-judge calibration
