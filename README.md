@@ -1,16 +1,28 @@
-## Hi there 👋
+# Chimbuchi (Buchi) Uwakwe
 
-<!--
-**Buchirano/Buchirano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Evaluation Engineer | Test Automation Engineer | Founder, [Boltz Automation LLC](https://www.boltzautomation.com)**
 
-Here are some ideas to get you started:
+I build the tests that decide whether AI systems and software actually work: coding benchmarks with hidden tests and frozen grading standards, agent trajectory evaluation, LLM regression testing, and automation frameworks that hold up in CI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+**[ai-evaluation-engineering](https://github.com/Buchirano/ai-evaluation-engineering)** — a working portfolio of AI evaluation engineering, mirrored from [Boltz Automation](https://github.com/boltzintelligence/ai-evaluation-engineering):
+
+- An evaluation harness with hidden tests, isolated runs, and a CI regression gate
+- A repository-level benchmark pack in SWE-bench format (FAIL_TO_PASS / PASS_TO_PASS) with a published failure analysis
+- A trajectory claim checker, a differential tester, and a retrieval evaluation
+
+## What I work with
+
+Python, Java, TypeScript · Playwright, Selenium, pytest, REST Assured · Docker, Jenkins, GitHub Actions · API and contract testing, HL7 FHIR validation · Benchmark design, rubric scoring, LLM-as-judge calibration
+
+## Background
+
+- Test Automation Engineer, 5 years, currently at VetsEZ (Health Data Management Program)
+- Independent AI evaluation work: benchmark creation and auditing, model and agent evaluation, code review
+- B.S. Computer Science, Western Governors University, 2025
+- Founder, Boltz Automation LLC, a Pennsylvania company providing AI annotation, benchmark development, and evaluation services to AI labs and data vendors
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/buchi-uwakwe-375334170) · [Boltz Automation](https://www.boltzautomation.com) · [Boltz on GitHub](https://github.com/boltzintelligence)
