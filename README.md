@@ -12,6 +12,12 @@ I build the tests that decide whether AI systems and software actually work: cod
 - A repository-level benchmark pack in SWE-bench format (FAIL_TO_PASS / PASS_TO_PASS) with a published failure analysis
 - A trajectory claim checker, a differential tester, and a retrieval evaluation
 
+**[playwright-pytest-framework](https://github.com/Buchirano/playwright-pytest-framework)** — a production-shaped automation framework in Python, built from scratch around a bundled demo app:
+
+- Playwright UI tests in the Page Object Model
+- A pytest API suite covering auth, authorization boundaries, and response contracts
+- Self-booting test environment, parallel execution, and full CI
+
 ## What I work with
 
 Python, Java, TypeScript · Playwright, Selenium, pytest, REST Assured · Docker, Jenkins, GitHub Actions · API and contract testing, HL7 FHIR validation · Benchmark design, rubric scoring, LLM-as-judge calibration
